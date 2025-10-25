@@ -1,4 +1,4 @@
-[<img width="4950" height="1238" alt="Image" src="https://github.com/user-attachments/assets/c1870888-7f5d-49fd-9c0a-18cfd86f6ec2" />](https://hamisu.dev)
+[<img width="4950" height="1238" alt="Image" src="https://github.com/user-attachments/assets/d51e839c-3949-47ab-be90-a37353477186" />](https://hamisu.dev)
 
 <!-- <h1 align="center">👋 Hey, I’m Eng. Hamisu Muh'd</h1> -->
 <h3 align="center">🚀 Senior Full-Stack Engineer | Builder | Innovator | Tech Strategist</h3>
